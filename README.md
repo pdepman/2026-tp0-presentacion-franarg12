@@ -18,8 +18,8 @@ Me llamo ***Francesco Nehuén Argenio*** (mis amigos me dicen Chesco), tengo 21 
  <img src="https://github.com/user-attachments/assets/ae4582c2-837f-4d1f-b1ae-2ee634237c36" width="300">
   
  - Me gusta mucho el cine y uno de mis planes favoritos es ir al IMAX cuando se estrena una pelicula filmada para ese formato.
- <img src="https://github.com/user-attachments/assets/1684099b-3881-4379-b990-7a0f3a02977c" width="300">
- <img src="https://github.com/user-attachments/assets/603665fd-0e23-4036-a727-ff053c4d46b6" width="300">
- <img src="https://github.com/user-attachments/assets/af6696e8-4577-4108-a5a2-f9f034acbaec" width="300">
+ <img src="https://github.com/user-attachments/assets/1684099b-3881-4379-b990-7a0f3a02977c" width="200">
+ <img src="https://github.com/user-attachments/assets/603665fd-0e23-4036-a727-ff053c4d46b6" width="200">
+ <img src="https://github.com/user-attachments/assets/af6696e8-4577-4108-a5a2-f9f034acbaec" width="200">
 
 
