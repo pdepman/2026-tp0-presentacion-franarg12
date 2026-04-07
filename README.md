@@ -2,7 +2,7 @@
 
 Me llamo ***Francesco Nehuén Argenio*** (mis amigos me dicen Chesco), tengo 21 años, mi legajo es 209.699-7 y estoy cursando el segundo año de la carrera.
 
-<img src="https://github.com/user-attachments/assets/a1342bbe-6c17-434d-ac60-11f636f248dd" width="300">
+<img src="https://github.com/user-attachments/assets/a1342bbe-6c17-434d-ac60-11f636f248dd" width="200">
 
 ## Datos curiosos ##
 
@@ -14,8 +14,8 @@ Me llamo ***Francesco Nehuén Argenio*** (mis amigos me dicen Chesco), tengo 21 
  - Soy fanático de los videojuegos, sobre todo los competitivos, ya sean MOBA (LOL), Shooters (CS y Valorant) o Battle Royale (Fortnite, Warzone).
  - Tengo dos perros: un Beagle llamado West y una salchicha llamada Malibú.
  
- <img src="https://github.com/user-attachments/assets/876cea82-c9f1-4475-b105-7339c8aa3b82" width="300">
- <img src="https://github.com/user-attachments/assets/ae4582c2-837f-4d1f-b1ae-2ee634237c36" width="300">
+ <img src="https://github.com/user-attachments/assets/876cea82-c9f1-4475-b105-7339c8aa3b82" width="200">
+ <img src="https://github.com/user-attachments/assets/ae4582c2-837f-4d1f-b1ae-2ee634237c36" width="200">
   
  - Me gusta mucho el cine y uno de mis planes favoritos es ir al IMAX cuando se estrena una pelicula filmada para ese formato.
  <img src="https://github.com/user-attachments/assets/1684099b-3881-4379-b990-7a0f3a02977c" width="200">
